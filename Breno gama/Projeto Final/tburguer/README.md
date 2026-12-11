@@ -205,10 +205,10 @@ Os arquivos otimizados serão gerados na pasta `dist/`.
 
 ## 15. Link do Frontend Publicado
 
-- **Vercel:** *Pendente de publicação externa (preencher com a URL real após concluir o deploy no Vercel).*
+- **Vercel:** https://tbgelato.vercel.app
 
 ---
 
 ## 16. Link da API Publicada
 
-- **JSON Server:** *Pendente de publicação externa (preencher com a URL real após publicar o serviço da API, por exemplo no Render ou Railway).*
+- **JSON Server (Render):** https://tgelato-api.onrender.com
